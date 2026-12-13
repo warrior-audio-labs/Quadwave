@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="420" viewBox="0 0 540 420">
+<rect width="540" height="420" fill="#1f2630"/>
+<rect x="1" y="1" width="538" height="418" fill="none" stroke="#4a5560"/>
+<text x="430" y="14" font-family="Arial, sans-serif" font-size="10" fill="#f0f0f0" text-anchor="middle" font-weight="bold">Quad Wave Table</text>
+<text x="45" y="20" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Oscillator</text>
+<text x="110" y="20" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Enable</text>
+<text x="175" y="20" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Free run</text>
+<text x="60" y="62" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Wavetable</text>
+<text x="190" y="62" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Position</text>
+<text x="320" y="62" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Morph</text>
+<text x="450" y="62" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Morph target</text>
+<text x="45" y="102" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Octave</text>
+<text x="125" y="102" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Fine</text>
+<text x="205" y="102" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Voices</text>
+<text x="285" y="102" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Unison</text>
+<text x="365" y="102" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Detune</text>
+<text x="445" y="102" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Spread</text>
+<text x="45" y="142" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Chord mode</text>
+<text x="125" y="142" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Chord type</text>
+<text x="205" y="142" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Sub level</text>
+<text x="285" y="142" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Sub oct</text>
+<text x="365" y="142" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">FM amount</text>
+<text x="445" y="142" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">FM source</text>
+<text x="45" y="182" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Ring amount</text>
+<text x="125" y="182" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Ring source</text>
+<text x="205" y="182" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Attack</text>
+<text x="285" y="182" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Release</text>
+<text x="365" y="182" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Level</text>
+<text x="45" y="222" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">M Volume</text>
+<text x="125" y="222" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">M Tune</text>
+<text x="205" y="222" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">M Detune</text>
+<text x="285" y="222" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Warmth</text>
+<text x="365" y="222" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Capture A</text>
+<text x="445" y="222" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Capture B</text>
+<text x="60" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Preset Morph</text>
+<text x="170" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Curve</text>
+<text x="280" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Steps</text>
+<text x="505" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Mix R</text>
+<text x="45" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Poly Pitch</text>
+<text x="120" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Poly Gate</text>
+<text x="195" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Master V/Oct</text>
+<text x="270" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Master Gate</text>
+<text x="345" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Morph CV</text>
+<text x="420" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Mix</text>
+<text x="495" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Mix L</text>
+<text x="45" y="324" font-family="Arial, sans-serif" font-size="6" fill="#d7dde2" text-anchor="middle">Osc 1</text>
+<text x="120" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Gate</text>
+<text x="195" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">FM</text>
+<text x="270" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Position</text>
+<text x="345" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Morph CV</text>
+<text x="420" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Level CV</text>
+<text x="495" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Osc out</text>
+<text x="45" y="348" font-family="Arial, sans-serif" font-size="6" fill="#d7dde2" text-anchor="middle">Osc 2</text>
+<text x="120" y="348" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Gate</text>
+<text x="195" y="348" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">FM</text>
+<text x="270" y="348" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Position</text>
+<text x="345" y="348" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Morph CV</text>
+<text x="420" y="348" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Level CV</text>
+<text x="495" y="348" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Osc out</text>
+<text x="45" y="372" font-family="Arial, sans-serif" font-size="6" fill="#d7dde2" text-anchor="middle">Osc 3</text>
+<text x="120" y="372" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Gate</text>
+<text x="195" y="372" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">FM</text>
+<text x="270" y="372" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Position</text>
+<text x="345" y="372" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Morph CV</text>
+<text x="420" y="372" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Level CV</text>
+<text x="495" y="372" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Osc out</text>
+<text x="45" y="396" font-family="Arial, sans-serif" font-size="6" fill="#d7dde2" text-anchor="middle">Osc 4</text>
+<text x="120" y="396" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Gate</text>
+<text x="195" y="396" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">FM</text>
+<text x="270" y="396" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Position</text>
+<text x="345" y="396" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Morph CV</text>
+<text x="420" y="396" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Level CV</text>
+<text x="495" y="396" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Osc out</text>
+</svg>

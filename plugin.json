@@ -1,0 +1,27 @@
+{
+  "slug": "QuadWaveTable",
+  "name": "Quadwave",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/Quadwave",
+  "manualUrl": "https://github.com/warrior-audio-labs/Quadwave",
+  "sourceUrl": "https://github.com/warrior-audio-labs/Quadwave",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "QuadWaveTable",
+      "name": "Quadwave",
+      "description": "Accessible four-oscillator wavetable synthesizer with morphing tables, unison and chord modes, polyphonic routing, and snapshot preset morphing for RackAccess. Port of the Virack Quad Wavetable Oscillator.",
+      "tags": [
+        "Oscillator",
+        "Wavetable",
+        "Utility"
+      ]
+    }
+  ]
+}
