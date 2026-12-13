@@ -1146,6 +1146,11 @@ struct QuadWaveTable : Module {
 
 };
 
+// Out-of-class definitions required for odr-use of the constexpr tables
+// (Windows/MinGW linker); initializers live in the class declaration.
+constexpr int QuadWaveTable::kChordIntervals[12][4];
+constexpr int QuadWaveTable::kChordSizes[12];
+
 struct ReadOnlyTextField : ui::TextField {
 	std::string lockedText;
 	void setLockedText(const std::string& s) {
