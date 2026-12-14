@@ -1,6 +1,6 @@
 # Quadwave
 
-This is QuadWave, a quad wavetable oscillator plug-in for VCV rack. I've always loved and I always will love wavetable synthesis I wanted to have access to it in VCV Rack, but I didn't find a quad wave table oscillator available, therefore I decided to make one. and this plugin, QuadWave, is the result of that. No wavetables are bundled with the plugin, however you can find a link to a lot of serum wavetables at the link below:
+This is QuadWave, a quad wavetable oscillator plug-in for VCV rack. I've always loved and I always will love wavetable synthesis I wanted to have access to it in VCV Rack, but I didn't find a quad wave table oscillator available, therefore I decided to make one. and this plugin, QuadWave, is the result of that. A starter set of generated wavetables is bundled with the plugin; however, you can also find a link to a lot of serum wavetables at the link below:
 
 https://github.com/mattetti/SerumWavetables
 

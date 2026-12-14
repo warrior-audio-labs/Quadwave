@@ -7,4 +7,6 @@ plugin.dylib
 *.vcvplugin
 .DS_Store
 # User-supplied wavetable data: not bundled, not published (see README)
-res/wavetables/
+res/wavetables/*
+!res/wavetables/SGS300/
+!res/wavetables/SGS300/*.wav
