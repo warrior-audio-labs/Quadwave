@@ -324,6 +324,27 @@ struct QuadWaveTable : Module {
 		idx = utClampi(idx, 0, (int) tableRefs.size() - 1);
 		return tableRefs[(size_t) idx].category + " — " + tableRefs[(size_t) idx].name;
 	}
+	// Resolve a stored (category, name) pair back to a table index in the
+	// current scan. Returns -1 when not found (caller keeps stored index).
+	int resolveTableIndex(const std::string& category, const std::string& name) {
+		ensureStoreLoaded();
+		std::lock_guard<std::mutex> lock(storeMutex);
+		for (size_t i = 0; i < tableRefs.size(); i++) {
+			if (tableRefs[i].category == category && tableRefs[i].name == name)
+				return (int) i;
+		}
+		return -1;
+	}
+	// Current (category, name) for an index; empty strings when out of range.
+	void tableKey(int idx, std::string& category, std::string& name) {
+		category.clear(); name.clear();
+		ensureStoreLoaded();
+		std::lock_guard<std::mutex> lock(storeMutex);
+		if (idx < 0 || idx >= (int) tableRefs.size()) return;
+		category = tableRefs[(size_t) idx].category;
+		name = tableRefs[(size_t) idx].name;
+	}
+
 	int addUserTable(const std::string& path) {
 		ensureStoreLoaded();
 		auto tbl = std::make_shared<WavetableData>();
@@ -1014,6 +1035,19 @@ struct QuadWaveTable : Module {
 		json_t* o = json_object();
 		json_object_set_new(o, "enable", json_boolean(s.enable));
 		json_object_set_new(o, "wavetable", json_integer(s.wavetable));
+		{
+			std::string wc, wn, mc, mn;
+			tableKey(s.wavetable, wc, wn);
+			if (!wn.empty()) {
+				json_object_set_new(o, "wavetableCategory", json_string(wc.c_str()));
+				json_object_set_new(o, "wavetableName", json_string(wn.c_str()));
+			}
+			tableKey(s.morphTarget, mc, mn);
+			if (!mn.empty()) {
+				json_object_set_new(o, "morphCategory", json_string(mc.c_str()));
+				json_object_set_new(o, "morphName", json_string(mn.c_str()));
+			}
+		}
 		json_object_set_new(o, "position", json_real(s.position));
 		json_object_set_new(o, "morph", json_real(s.morph));
 		json_object_set_new(o, "morphTarget", json_integer(s.morphTarget));
@@ -1045,6 +1079,22 @@ struct QuadWaveTable : Module {
 		if ((f = json_object_get(o, "position")) && json_is_number(f)) s.position = utClamp01((float) json_number_value(f));
 		if ((f = json_object_get(o, "morph")) && json_is_number(f)) s.morph = utClamp01((float) json_number_value(f));
 		if ((f = json_object_get(o, "morphTarget")) && json_is_integer(f)) s.morphTarget = utClampi((int) json_integer_value(f), 0, 4096);
+		{
+			std::string wc, wn, mc, mn;
+			json_t* fv;
+			if ((fv = json_object_get(o, "wavetableCategory")) && json_is_string(fv)) wc = json_string_value(fv);
+			if ((fv = json_object_get(o, "wavetableName")) && json_is_string(fv)) wn = json_string_value(fv);
+			if (!wn.empty()) {
+				int r = resolveTableIndex(wc, wn);
+				if (r >= 0) s.wavetable = r;
+			}
+			if ((fv = json_object_get(o, "morphCategory")) && json_is_string(fv)) mc = json_string_value(fv);
+			if ((fv = json_object_get(o, "morphName")) && json_is_string(fv)) mn = json_string_value(fv);
+			if (!mn.empty()) {
+				int r = resolveTableIndex(mc, mn);
+				if (r >= 0) s.morphTarget = r;
+			}
+		}
 		if ((f = json_object_get(o, "octave")) && json_is_integer(f)) s.octave = utClampi((int) json_integer_value(f), -4, 4);
 		if ((f = json_object_get(o, "fine")) && json_is_number(f)) s.fine = utClampf((float) json_number_value(f), -100.f, 100.f);
 		if ((f = json_object_get(o, "voices")) && json_is_integer(f)) s.voices = utClampi((int) json_integer_value(f), 1, 8);

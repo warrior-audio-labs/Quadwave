@@ -44,6 +44,8 @@ V/Oct Input** transposes everything; **Master Gate Input** plays silent
 oscillators. Nothing patched into pitch inputs plays the oscillator at its
 tuned pitch from the panel settings.
 
+Wavetable selections are stored by category and name, so adding new wavetable files does not remap your saved presets or patches.
+
 Factory presets ship with the plugin (Init, Analog Timbres, Classic
 Waveforms, Digital Wavetables, Morph Demo, Native Instruments, Waldorf
 Frames, Waldorf Instrument). Presets reference wavetables by name, so they
