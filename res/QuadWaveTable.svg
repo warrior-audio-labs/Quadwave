@@ -35,14 +35,14 @@
 <text x="60" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Preset Morph</text>
 <text x="170" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Curve</text>
 <text x="280" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Steps</text>
-<text x="505" y="256" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Mix R</text>
+<text x="510" y="293" font-family="Arial, sans-serif" font-size="7" fill="#d7dde2" text-anchor="middle">Mix R</text>
 <text x="45" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Poly Pitch</text>
 <text x="120" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Poly Gate</text>
 <text x="195" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Master V/Oct</text>
 <text x="270" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Master Gate</text>
 <text x="345" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Morph CV</text>
 <text x="420" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Mix</text>
-<text x="495" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Mix L</text>
+<text x="465" y="293" font-family="Arial, sans-serif" font-size="6.5" fill="#d7dde2" text-anchor="middle">Mix L</text>
 <text x="45" y="324" font-family="Arial, sans-serif" font-size="6" fill="#d7dde2" text-anchor="middle">Osc 1</text>
 <text x="120" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">Gate</text>
 <text x="195" y="324" font-family="Arial, sans-serif" font-size="5.5" fill="#d7dde2" text-anchor="middle">FM</text>

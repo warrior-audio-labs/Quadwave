@@ -1283,20 +1283,21 @@ struct QuadWaveTableWidget : ModuleWidget {
 		addParam(createParamCentered<VCVButton>(Vec(365.f, 238.f), module, QuadWaveTable::CAPTURE_A_PARAM));
 		addParam(createParamCentered<VCVButton>(Vec(445.f, 238.f), module, QuadWaveTable::CAPTURE_B_PARAM));
 
-		// Preset morph row + Mix R output (right end of this band)
+		// Preset morph row
 		addParam(createParamCentered<RoundBlackKnob>(Vec(60.f, 272.f), module, QuadWaveTable::PRESET_MORPH_PARAM));
 		addParam(createParamCentered<RoundBlackSnapKnob>(Vec(170.f, 272.f), module, QuadWaveTable::MORPH_CURVE_PARAM));
 		addParam(createParamCentered<RoundBlackSnapKnob>(Vec(280.f, 272.f), module, QuadWaveTable::MORPH_STEPS_PARAM));
-		addOutput(createOutputCentered<PJ301MPort>(Vec(505.f, 272.f), module, QuadWaveTable::OUT_MIX_R));
 
-		// Poly/master/morph jack band
+		// Poly/master/morph jack band, then mix outputs grouped
+		// (tab order: Mix, Mix L, Mix R adjacent — not split by inputs)
 		addInput(createInputCentered<PJ301MPort>(Vec(45.f, 306.f), module, QuadWaveTable::IN_POLY_PITCH));
 		addInput(createInputCentered<PJ301MPort>(Vec(120.f, 306.f), module, QuadWaveTable::IN_POLY_GATE));
 		addInput(createInputCentered<PJ301MPort>(Vec(195.f, 306.f), module, QuadWaveTable::IN_MASTER_VOCT));
 		addInput(createInputCentered<PJ301MPort>(Vec(270.f, 306.f), module, QuadWaveTable::IN_MASTER_GATE));
 		addInput(createInputCentered<PJ301MPort>(Vec(345.f, 306.f), module, QuadWaveTable::IN_MORPH_CV));
 		addOutput(createOutputCentered<PJ301MPort>(Vec(420.f, 306.f), module, QuadWaveTable::OUT_MIX));
-		addOutput(createOutputCentered<PJ301MPort>(Vec(495.f, 306.f), module, QuadWaveTable::OUT_MIX_L));
+		addOutput(createOutputCentered<PJ301MPort>(Vec(465.f, 306.f), module, QuadWaveTable::OUT_MIX_L));
+		addOutput(createOutputCentered<PJ301MPort>(Vec(510.f, 306.f), module, QuadWaveTable::OUT_MIX_R));
 
 		// Per-oscillator mono jack rows (V/Oct, Gate, FM, Position, Morph, Level CV, Out)
 		for (int i = 0; i < 4; i++) {
